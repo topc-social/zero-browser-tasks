@@ -1,9 +1,9 @@
-# PROJECT_NAME tasks
+# Zero Browser tasks
 
-PROJECT_NAME's public project repo: tasks and the Neki ledger. Project page: PROJECT_URL
+Zero Browser's public project repo: tasks and the Neki ledger. Project page: https://www.ideato.social/projects/zero-browser
 
 - [Issues](../../issues): open tasks. Each issue is one task, and its `neki:N` label is the Neki it earns (1 Neki = 1 rupee of work at market price).
-- [`LEDGER.md`](LEDGER.md): who has earned what. Your share of PROJECT_NAME = your Neki / all Neki there.
+- [`LEDGER.md`](LEDGER.md): who has earned what. Your share of Zero Browser = your Neki / all Neki there.
 
 ## How it works
 
